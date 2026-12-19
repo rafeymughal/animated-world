@@ -1,0 +1,71 @@
+
+.scroll-section {
+  min-height: 100vh;
+  padding: 120px 7%;
+  background: #191919;
+  color: white;
+}
+
+.scroll-heading {
+  margin-bottom: 80px;
+}
+
+.scroll-heading > p {
+  color: #c4f56a;
+  letter-spacing: 5px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.reveal-title {
+  font-size: clamp(55px, 9vw, 110px);
+  line-height: 1;
+  font-weight: 900;
+}
+
+.reveal-title span {
+  color: #c4f56a;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.reveal-card {
+  min-height: 280px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #292929;
+  border: 1px solid #444;
+  transition: 0.3s;
+}
+
+.reveal-card:hover {
+  transform: translateY(-10px);
+  border-color: #c4f56a;
+}
+
+.reveal-card span {
+  color: #c4f56a;
+  margin-bottom: auto;
+}
+
+.reveal-card h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.reveal-card p {
+  color: #aaa;
+}
+
+@media (max-width: 750px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
+

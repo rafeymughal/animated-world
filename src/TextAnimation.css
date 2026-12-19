@@ -1,0 +1,48 @@
+
+.text-animation {
+  min-height: 100vh;
+  background: #e9e5dc;
+  color: #171717;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 100px 8%;
+  overflow: hidden;
+}
+
+.text-label {
+  font-size: 12px;
+  letter-spacing: 6px;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.split-heading {
+  font-size: clamp(55px, 10vw, 135px);
+  line-height: 0.95;
+  font-weight: 950;
+  letter-spacing: -5px;
+  perspective: 600px;
+}
+
+.split-heading .split-char {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.split-subtitle {
+  font-size: 18px;
+  color: #777;
+  margin-top: 40px;
+  max-width: 400px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .split-heading {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+}
+

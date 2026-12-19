@@ -1,0 +1,157 @@
+
+.interactive-section {
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  padding: 110px 7%;
+  overflow: hidden;
+  position: relative;
+}
+
+.interactive-header {
+  margin-bottom: 65px;
+}
+
+.interactive-header > p {
+  color: #c4f56a;
+  letter-spacing: 5px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.interactive-heading {
+  font-size: clamp(55px, 9vw, 115px);
+  line-height: 0.95;
+  font-weight: 900;
+  letter-spacing: -4px;
+}
+
+.interactive-heading span {
+  color: #c4f56a;
+}
+
+.interactive-description {
+  color: #999;
+  max-width: 430px;
+  line-height: 1.8;
+  margin: 25px 0 35px;
+}
+
+.magnetic-wrapper {
+  display: inline-flex;
+  padding: 15px;
+  margin: -15px;
+}
+
+.magnetic-button {
+  background: #c4f56a;
+  color: #101010;
+  border: none;
+  padding: 20px 35px;
+  font-weight: 900;
+  cursor: pointer;
+  border-radius: 50px;
+}
+
+.interactive-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.interactive-card {
+  height: 420px;
+  position: relative;
+  overflow: hidden;
+  background: #252525;
+  cursor: pointer;
+}
+
+.interactive-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    transparent 35%,
+    rgba(0, 0, 0, 0.7)
+  );
+  pointer-events: none;
+}
+
+.card-overlay span {
+  color: #c4f56a;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.card-overlay h2 {
+  font-size: clamp(30px, 4vw, 55px);
+  margin-top: 10px;
+}
+
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #c4f56a;
+  color: #101010;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+}
+
+.custom-cursor span {
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .interactive-section:hover .custom-cursor {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 700px) {
+  .interactive-section {
+    padding: 80px 5%;
+  }
+
+  .interactive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interactive-card {
+    height: 320px;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+
+  .interactive-heading {
+    letter-spacing: -2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-card img {
+    transition: none;
+  }
+}

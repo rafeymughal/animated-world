@@ -1,0 +1,154 @@
+
+.creative-showcase {
+  background: #080812;
+  color: #fff;
+  padding: 120px 7%;
+  overflow: hidden;
+}
+
+.showcase-top {
+  display: flex;
+  justify-content: space-between;
+  color: #9994a9;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 100px;
+}
+
+.showcase-heading-wrapper {
+  perspective: 1000px;
+}
+
+.showcase-heading {
+  font-size: clamp(65px, 12vw, 170px);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -9px;
+  margin: 0;
+}
+
+.showcase-heading span {
+  display: block;
+}
+
+.showcase-gradient {
+  background: linear-gradient(
+    100deg,
+    #a855f7,
+    #ec4899,
+    #22d3ee
+  );
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.showcase-description {
+  max-width: 480px;
+  margin: 55px 0 90px auto;
+  color: #aaa5bb;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.showcase-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  background: #171324;
+}
+
+.showcase-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transform-origin: center;
+}
+
+.showcase-image-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 2px;
+  background: linear-gradient(
+    transparent,
+    rgba(0, 0, 0, 0.7)
+  );
+}
+
+.showcase-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  padding-top: 100px;
+}
+
+.showcase-small-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b77aff;
+}
+
+.showcase-info h3 {
+  font-size: clamp(40px, 6vw, 75px);
+  line-height: 1;
+  letter-spacing: -3px;
+  margin-top: 20px;
+}
+
+.showcase-info p {
+  max-width: 350px;
+  color: #aaa5bb;
+  line-height: 1.9;
+}
+
+@media (max-width: 768px) {
+  .creative-showcase {
+    padding: 80px 6%;
+  }
+
+  .showcase-top {
+    margin-bottom: 65px;
+    gap: 20px;
+    font-size: 8px;
+  }
+
+  .showcase-heading {
+    font-size: clamp(55px, 13vw, 95px);
+    letter-spacing: -4px;
+  }
+
+  .showcase-description {
+    margin: 40px 0 60px;
+    font-size: 14px;
+  }
+
+  .showcase-image-wrapper {
+    height: 420px;
+  }
+
+  .showcase-info {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 65px;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .showcase-image-wrapper {
+    height: 320px;
+  }
+
+  .showcase-image-overlay {
+    padding: 15px;
+    font-size: 8px;
+  }
+}

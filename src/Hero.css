@@ -1,0 +1,85 @@
+
+.hero {
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  padding: 35px 7%;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #333;
+  padding-bottom: 25px;
+}
+
+.navbar h2 {
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.navbar p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #999;
+}
+
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hero-tag {
+  color: #c4f56a;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+  font-size: 12px;
+}
+
+.hero-title {
+  font-size: clamp(45px, 8vw, 105px);
+  line-height: 1.05;
+  font-weight: 900;
+}
+
+.hero-title span {
+  color: #c4f56a;
+}
+
+.hero-description {
+  color: #aaa;
+  max-width: 450px;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.hero-button {
+  background: #c4f56a;
+  color: #101010;
+  border: none;
+  padding: 18px 35px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-button:hover {
+  background: white;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+  .navbar p {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: 43px;
+  }
+}

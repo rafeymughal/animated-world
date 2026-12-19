@@ -1,0 +1,33 @@
+
+.three-container {
+  width: 100%;
+  height: 100vh;
+  min-height: 500px;
+  position: relative;
+  overflow: hidden;
+  background: #080812;
+  isolation: isolate;
+}
+
+.three-container canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .three-container {
+    height: 75vh;
+    min-height: 450px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .three-container {
+    height: 65vh;
+    min-height: 380px;
+  }
+}
